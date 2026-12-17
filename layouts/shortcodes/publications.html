@@ -6,7 +6,11 @@
 <div class="pub" id="{{ $p.key }}">
 <span class="pub-num">[{{ sub $total $i }}]</span>
 <div class="pub-body">
+{{- if $p.url }}
 <a class="pub-title" href="{{ $p.url | safeURL }}" target="_blank">{{ $p.title }}</a><br>
+{{- else }}
+<span class="pub-title">{{ $p.title }}</span><br>
+{{- end }}
 {{ $p.authors | markdownify }}<br>
 {{ $p.venue | markdownify }}{{ with $p.badge }} <span class="award-badge">{{ . }}</span>{{ end }}
 </div>

@@ -2,6 +2,12 @@
 # Citation numbers are assigned from the bottom (oldest = 1), so existing numbers never change.
 # `key` is the anchor id on /research/ and the argument of the cite shortcode.
 
+- key: modular-world-models-2027
+  title: "Learning Modular World Models by Composing Reusable Dynamics"
+  url: "https://openreview.net/forum?id=qJDwJK04eH"
+  authors: "Fan Feng*, **Lingjing Kong***, Kevin Murphy & Kun Zhang."
+  venue: "_ICLR 2027_"
+
 - key: k2-horizon-2026
   title: "K2-Horizon: A Frontier Fleet of Open Source Language Models"
   url: "https://arxiv.org/abs/2611.21003"

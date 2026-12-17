@@ -32,7 +32,7 @@ I ask which data and structural assumptions **identify** the mechanisms behind o
 - **Adaptation:** variation across domains reveals which mechanisms are **shared** and which **change**; the shared part transfers {{< cite partial-disentanglement-2022 >}}.
 - **Extrapolation:** learned mechanisms extend beyond the training support {{< cite causal-extrapolation-2024 >}}. **Composition** is the special case of new combinations of known concepts, in image generation {{< cite learning-by-analogy-2026 >}} and language-model reasoning {{< cite reusable-modules-2026 diffusion-reasoning-2026 >}}.
 - **Exploration:** when the data in hand cannot identify what transfers, the model seeks the **missing evidence**, guided by verification signals that transfer to unseen situations in world models {{< cite world-action-verifier-2026 >}} and by the coverage that reusable reasoning skills need {{< cite reusable-modules-2026 >}}.
-- **Multimodal world models:** reusable dynamics that anticipate the consequences of actions and transfer across environments, continuing the multimodal and exploration lines.
+- **Multimodal world models:** reusable dynamics that anticipate the consequences of actions and transfer across environments, continuing the multimodal and exploration lines {{< cite modular-world-models-2027 >}}.
 
 ### Interpretability {#interpret}
 

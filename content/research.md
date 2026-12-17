@@ -9,7 +9,7 @@ description: "Beyond Prediction: causal representation learning, current and fut
 
 <figure class="wide-figure">
 <a href="/images/research_overview.png" target="_blank" title="Open the figure at full size"><img src="/images/research_overview.png" alt="Research overview: causality for machine learning (transferability, interpretability, controllability) and machine learning for causality."></a>
-<figcaption>My research at a glance. Bracketed numbers, here and in the text below, refer to the <a href="#publications">publication list</a>.</figcaption>
+<figcaption>My research at a glance.</figcaption>
 </figure>
 
 [Overview](#overview) · [Causality for ML](#causality-for-ml) · [ML for causality](#ml-for-causality) · [Publications](#publications)
@@ -32,7 +32,7 @@ I ask which data and structural assumptions **identify** the mechanisms behind o
 - **Adaptation:** variation across domains reveals which mechanisms are **shared** and which **change**; the shared part transfers {{< cite partial-disentanglement-2022 >}}.
 - **Extrapolation:** learned mechanisms extend beyond the training support {{< cite causal-extrapolation-2024 >}}. **Composition** is the special case of new combinations of known concepts, in image generation {{< cite learning-by-analogy-2026 >}} and language-model reasoning {{< cite reusable-modules-2026 diffusion-reasoning-2026 >}}.
 - **Exploration:** when the data in hand cannot identify what transfers, the model seeks the **missing evidence**, guided by verification signals that transfer to unseen situations in world models {{< cite world-action-verifier-2026 >}} and by the coverage that reusable reasoning skills need {{< cite reusable-modules-2026 >}}.
-- **Multimodal world models:** reusable dynamics that anticipate the consequences of actions and transfer across environments, continuing the multimodal and exploration lines {{< cite modular-world-models-2027 >}}.
+- **Multimodal world models:** reusable dynamics that anticipate the consequences of actions and transfer across environments {{< cite modular-world-models-2027 >}}.
 
 ### Interpretability {#interpret}
 
@@ -66,7 +66,7 @@ I ask which data and structural assumptions **identify** the mechanisms behind o
 ## Publications {#publications}
 
 <p style="font-size: 0.9em; color: #666; margin-bottom: 1em;">
-  <em>* indicates co-first authorship. Numbers count up from the bottom of the list, so they stay fixed as new papers are added at the top.</em>
+  <em>* indicates co-first authorship.</em>
 </p>
 
 {{< publications >}}

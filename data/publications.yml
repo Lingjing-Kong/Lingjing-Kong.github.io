@@ -90,7 +90,7 @@
 
 - key: biomedical-observations-2025
   title: "Causal Representation Learning from Multimodal Biomedical Observations"
-  url: "https://openreview.net/forum?id=hjROBHstZ3"
+  url: "https://arxiv.org/abs/2411.06518"
   authors: "Yuewen Sun*, **Lingjing Kong***, Guangyi Chen, Loka Li, Gongxu Luo, Zijian Li, Yixuan Zhang, Yujia Zheng, Mengyue Yang, Petar Stojanov, Eran Segal, Eric P. Xing & Kun Zhang."
   venue: "_ICLR 2025_"
 
